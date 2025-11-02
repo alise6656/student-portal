@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Course Registration Portal</title>
+    <link rel="stylesheet" href="style.css"> <!-- link to your CSS file -->
+</head>
+<body>
+    <header>
+        <!--header on top of page -->
+        <h1>Student Course Registration Portal</h1>
+    </header>
+
+    <main>
+        <section class="welcome">
+            <h2>Welcome to the Portal</h2><!--header -->
+            <p><!--text underneath the header -->
+                This portal allows students to register for courses, view their current registrations, and manage their profiles.
+                Administrators can manage courses and approve student registrations.
+            </p>
+            <div class="buttons"><!--Buttons on bottom of section-->
+                <a href="student_login.php" class="btn">Student Login</a><!--Links to student_login.php-->
+                <a href="register.php" class="btn">Student Register</a><!--Links to register.php-->
+                <a href="admin_login.php" class="btn">Admin Login</a><!--Links to admin_login.php-->
+            </div>
+        </section>
+    </main>
+</body>
+<!--Success message is printed after student is register -->
+<div id="success-message" class="success-message">
+   Your registersation has been succesfull<!--prints this text -->
+</div>
+
+<script>
+  // Show message if success is found URL
+  if (window.location.search.includes('success')) {//searchs for success in url
+    const box = document.getElementById('success-message');//uses the class above message
+    box.style.display = 'block';//hidden by defult in css and this makes message visible
+
+    //  disappears automatically after 5 seconds
+    setTimeout(() => {
+      box.style.display = 'none';
+    }, 5000);
+  }
+</script>
+</html>

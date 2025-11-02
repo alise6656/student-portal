@@ -1,0 +1,130 @@
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f7fb;
+    color: #333;
+}
+/* Header */
+header {
+    background-color: #003366;/*Background colour of header */
+    color: white;/*text colour to be white*/
+    padding: 20px;/**/
+    text-align: center;/*centers the text*/
+}
+/* Main Section */
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 70vh;
+}
+/*section that ive called welcome */
+.welcome {
+    text-align: center;/*center texts */
+    max-width: 600px;
+    background: white;/*colour of section to be white*/
+    padding: 40px;
+    border-radius: 10px;/*rounded corners*/
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);/*shadow around the section*/
+}
+
+.welcome h2 {
+    color: #003366;/*header text colour*/
+    margin-bottom: 10px;
+}
+
+.welcome p {
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+/* Button */
+.buttons {
+    display: flex;/* aligns buttons side by side */
+    justify-content: center;
+    gap: 15px;/* adds space between buttons */
+}
+
+.btn {
+    background-color: #003366;/*button colours is blue */
+    color: white;/*text in button is white */
+    padding: 10px 20px;/* space inside the button */
+    border-radius: 5px;/*round corners*/
+    text-decoration: none;/* removes underline */
+    transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #0055aa;/* lighter blue on hover */
+}
+
+/* Registration Container */
+.register {
+    background: white;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    width: 90%;
+    max-width: 450px;
+    max-height: 450px;
+    text-align: center;
+}
+.register h2 {
+    color: #003366;
+    margin-bottom: 9px;
+}
+/* Making all labels appear on top of input fields */
+.register form label {
+    display: block;       /* makes label a block element */
+    margin-bottom: 5px;   /* space between label and input */
+    font-weight: bold;    /*  makes label bold*/
+    text-align: left;     /* aligns text to the left */
+}
+.register form input {
+    width: 100%;          /* makes input box take full width */
+    padding: 8px;         /* space inside input */
+    margin-bottom: 20px;  /* space below input */
+    border-radius: 5px;   /* rounded corners */
+    box-sizing: border-box; /* ensures padding doesn't break width */
+}
+
+/* Succesfully message after you click register button */
+.success-message {
+  display: none; /* Hidden by default */
+  position: fixed;
+  top: 10px;
+  left: 0;
+  width: 100%;/*width is 100 so it covers the top screen and makes it more visible */
+  background-color: #4CAF50; /* colour is green */
+  color: white;/*text inside is white */
+  text-align: center;/*text is center */
+  padding: 10px;
+  z-index: 1000;
+}
+/*Student Login*/
+.student {
+    text-align: center;/*center texts */
+    max-width: 300px;
+    max-height: 350px;
+    background: white;/*colour of section to be white*/
+    padding: 40px;
+    border-radius: 10px;/*rounded corners*/
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);/*shadow around the section*/
+}
+.student h2 {
+    color: #003366;/*header text colour*/
+    margin-bottom: 10px;
+}
+.student form label {
+    display: block;       /* makes label a block element */
+    margin-bottom: 5px;   /* space between label and input */
+    font-weight: bold;    /*  makes label bold*/
+    text-align: left;     /* aligns text to the left */
+}
+.student form input {
+    width: 100%;          /* makes input take full width */
+    padding: 8px;         /* space inside input */
+    margin-bottom: 20px;  /* space below input */
+    border-radius: 5px;   /* rounded corners */
+    box-sizing: border-box; /* ensures padding doesn't break width */
+}
